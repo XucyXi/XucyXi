@@ -1,10 +1,11 @@
 # JERE LAPPALAINEN ("Xucy")
 
-**Software Engineer | Lead Developer, Founder @ Xucy Studios | AI & ML Engineering Student**
+**Software Engineer | Lead Developer, Founder @ Xucy Studios | AI & ML Engineering**
 
-I am a software engineer based in Helsinki, specializing in Full-stack development, Artificial Intelligence, and Machine Learning. I currently lead technical development at my own indie studio, where I oversee software architecture, project management, and implementation. I am passionate about writing clean, maintainable code and solving complex technical challenges across the entire technology stack.
+I'm an electrified Software Engineer from Helsinki! I specialize in full-stack, AI/ML, and software architecture with a sprinkle of (soul crushing) development. I lead technical development at my own indie studio, so I've got plenty of hands-on experience with all of the above. Real passionate about getting clean & maintainable work done, and all in all, even complex technical issues are a nice breakfast on the go.
 
----
+
+
 
 ## Technical Competencies
 
@@ -23,7 +24,9 @@ I am a software engineer based in Helsinki, specializing in Full-stack developme
 ### Tools & Methodologies
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=github-actions&logoColor=white) ![Agile](https://img.shields.io/badge/Agile-5C2D91?style=for-the-badge&logo=azure-devops&logoColor=white) ![Scrum](https://img.shields.io/badge/Scrum-008CB9?style=for-the-badge&logo=jira&logoColor=white) ![Clean Code](https://img.shields.io/badge/Clean_Code-000000?style=for-the-badge&logo=sonarqube&logoColor=white)
 
----
+
+
+
 
 ## Featured Projects
 
@@ -42,19 +45,22 @@ I am a software engineer based in Helsinki, specializing in Full-stack developme
 * **Tech Stack:** Python
 * **Focus:** Randomization logic, algorithmic efficiency, and user experience.
 
----
 
-## Technical Approach
 
-I believe that excellent software is not just about functionality; it requires maintainability, scalability, and clarity. I advocate for clean code practices and prioritize the simplest, most effective solutions to complex problems. Whether driving development independently or leading a team, my focus remains on building robust architectures and fostering continuous learning.
 
----
+## My Technical Approach
+
+Anyone can get code to run, so I care way more about making sure the next person (or future me) doesn't hate reading it. I'm all in on clean code and picking the simplest, most effective solution over over-engineering. Whether I'm building solo or leading a team, I focus on solid architecture and making sure everyone is actually learning and getting sharper along the way.
+
+
+
 
 ## Metrics & Activity
 
 [![GitHub Stats](https://github-readme-stats-fast.vercel.app/api?username=XucyXi&theme=transparent&hide_border=true&title_color=black&text_color=black&icon_color=black)](https://github.com/XucyXi)
 
----
+
+
 
 ## Connect
 
