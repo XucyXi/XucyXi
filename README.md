@@ -35,18 +35,10 @@ I'm an electrified Software Engineer from Helsinki! I specialize in full-stack, 
 * **Tech Stack:** Godot 4
 * **Focus:** Scalable software architecture, core game mechanics implementation, and managing the release pipeline and version control (targeting Steam 2027-2028).
 
-### [Index Order](https://github.com/XucyXi/Index-Orders)
-*A robust management tool and randomized generator with data persistence, designed for tabletop narrative scenarios.*
-* **Tech Stack:** Python, PySide6 GUI Framework
-* **Focus:** Cross-platform compatibility, UI state management, and structured data serialization.
-
-### [Probability Simulator](https://github.com/XucyXi/die-roller)
-*A terminal-based statistical probability tool featuring cross-platform compatibility and an interactive user interface.*
-* **Tech Stack:** Python
-* **Focus:** Randomization logic, algorithmic efficiency, and user experience.
-
-
-
+### Lex - Team lead
+*Legal system for law practitioners*
+* **Tech Stack:** Java
+* Product in development, more info when closer to release.
 
 ## My Technical Approach
 
