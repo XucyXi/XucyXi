@@ -33,7 +33,7 @@ I'm an electrified Software Engineer from Helsinki! I specialize in full-stack, 
 ### [Xucy Studios](https://xucystudios.com) - Lead Developer
 *Directing the technical architecture and development of a commercial turn-based game.*
 * **Tech Stack:** Godot 4
-* **Focus:** Scalable software architecture, core game mechanics implementation, and managing the release pipeline and version control (targeting Steam 2027-2028).
+* **Focus:** Scalable software architecture, core game mechanics implementation, and managing the release pipeline and version control (targeting Steam 2028-2029).
 
 ### Lex - Team lead
 *Legal system for law practitioners*
